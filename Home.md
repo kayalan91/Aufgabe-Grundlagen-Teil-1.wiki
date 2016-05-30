@@ -1,6 +1,7 @@
 # **Welcome to the Aufgabe-Grundlagen-Teil-1 wiki!**
 
 1.Erklären Sie die fünf wesentlichen Elemente des frühen Web, die immer noch die Kernelemente des Modernen Web sind!
+
 Uniform Resource Locator (URL) um eine Ressource eindeutig im WWW zu identifizieren
 Hypertext Transfer Protocol (HTTP) um zu beschreiben wie das Request-Response Paradigma funktioniert
 Web Server Software um auf HTTP Requests zu antworten
@@ -201,10 +202,10 @@ Aspekte: Leistungsfähigkeit der Clients. schnelle Reaktionsfähigkeit.
 
 Statuscodes werden von dem Server im Response Header gesendet und beschreiben den Status des Requests. 
 
-2xx – Request erfolgreich
-3xx – Ressource verschoben
-4xx – Clientfehler
-5xx – Serverfehler
+* 2xx – Request erfolgreich
+* 3xx – Ressource verschoben
+* 4xx – Clientfehler
+* 5xx – Serverfehler
 
 
 14.Was versteht man unter einem Servlet?
